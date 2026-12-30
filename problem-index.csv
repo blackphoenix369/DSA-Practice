@@ -2,5 +2,5 @@ Problem,Platform,Difficulty,Primary Topic,Secondary Topics,Data Structure,Status
 Two Sum,LeetCode,Easy,Hashing,Array,Unordered Map,Solved
 3Sum,LeetCode,Medium,Two Pointers,Sorting Array,Vector,Solved
 Longest Substring,LeetCode,Medium,Sliding Window,Hashing String,Unordered Map,Solved
-Number of Islands,LeetCode,Medium,DFS,Graph Matrix,Visited Matrix,Solved
 LRU Cache,LeetCode,Medium,Design,Hashing Linked List,Unordered Map,Practicing
+Number of Islands,LeetCode,Medium,DFS,Graph Matrix,Visited Matrix,Solved
