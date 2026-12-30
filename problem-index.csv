@@ -3,4 +3,7 @@ Two Sum,LeetCode,Easy,Hashing,Array,Unordered Map,Solved
 3Sum,LeetCode,Medium,Two Pointers,Sorting Array,Vector,Solved
 Longest Substring,LeetCode,Medium,Sliding Window,Hashing String,Unordered Map,Solved
 LRU Cache,LeetCode,Medium,Design,Hashing Linked List,Unordered Map,Practicing
+Merge K Sorted Lists,LeetCode,Hard,Heap / Priority Queue,Linked List; Divide and Conquer,Min Heap,Solved
+Valid Parentheses,LeetCode,Easy,Stack,String,LIFO Stack,Solved
+Search in Rotated Sorted Array,LeetCode,Medium,Binary Search,Array; Rotated Sorted Array,Vector,Solved
 Number of Islands,LeetCode,Medium,DFS,Graph Matrix,Visited Matrix,Solved
